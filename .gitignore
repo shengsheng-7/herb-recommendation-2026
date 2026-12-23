@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.env*
+output/
+data/
+features/
+*.pt
+*.npz
+*.csv
+*.zip
+*.doc*
+*.png
+*.pdf
